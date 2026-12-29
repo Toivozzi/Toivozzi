@@ -1,4 +1,4 @@
-**🇫🇮 Toivo | Java & JavaScript | Minecraft Developer  
+**Toivo | Java & JavaScript | Minecraft Developer  
 Interested in Minecraft servers, computers & technology.**
 
 <p align="center">

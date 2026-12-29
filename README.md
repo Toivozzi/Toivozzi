@@ -6,7 +6,7 @@ Interested in Minecraft servers, computers & technology.**
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Toivozzi&layout=compact&theme=rose&hide_border=true" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Toivozzi&layout=compact&theme=tokyonight&hide_border=true&card_width=700&langs_count=6" />
 </p>
 
 <p align="center">
